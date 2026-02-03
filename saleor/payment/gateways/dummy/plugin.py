@@ -26,7 +26,7 @@ class DeprecatedDummyGatewayPlugin(BasePlugin):
     This plugin is deprecated and will be removed in future version.
     """
 
-    PLUGIN_ID = "mirumee.payments.dummy"
+    PLUGIN_ID = "saleor.io.dummy-payment-app"
     PLUGIN_NAME = GATEWAY_NAME
     DEFAULT_ACTIVE = True
     DEFAULT_CONFIGURATION = [

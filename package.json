@@ -21,5 +21,6 @@
   },
   "scripts": {
     "release": "release-it"
-  }
+  },
+  "packageManager": "pnpm@10.28.2+sha1.ca14ef85043bcf001d0ba152c8629d9fac7fb799"
 }
